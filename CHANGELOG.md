@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.299](https://github.com/UKGovernmentBEIS/inspect_ai/compare/0.3.298...0.3.299) (2026-12-16)
+
+
+### Features
+
+* **sentinel:** word the sidecar's terminated and completed causes ([#7416](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7416)) ([1432ec9](https://github.com/UKGovernmentBEIS/inspect_ai/commit/1432ec93ad9a7c1d9aef398c7feb813895e52489))
+
+
+### Bug Fixes
+
+* **bridge:** bridged Gemini agents' seed is forwarded instead of dropped ([#6658](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6658)) ([c3f5102](https://github.com/UKGovernmentBEIS/inspect_ai/commit/c3f5102c48823ac823e6949c608d5efbe2c788ff))
+* **sentinel:** a retry is never scored on an earlier attempt's sidecar monitor state ([#7292](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7292)) ([7166bf7](https://github.com/UKGovernmentBEIS/inspect_ai/commit/7166bf7b89f49172e0a3842f2711c9d5e8ec2051))
+
 ## [0.3.298](https://github.com/UKGovernmentBEIS/inspect_ai/compare/0.3.297...0.3.298) (2026-12-16)
 
 
